@@ -1,0 +1,1 @@
+This folder details more advanced topics within BloomManager
