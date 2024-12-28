@@ -1,4 +1,4 @@
-You should only have one proxy (bungeecord, waterfall, or velocity) on each node (dedicated server) on your network, connected by RedisBungee. 
+You should only have one proxy (bungeecord, waterfall, or velocity) on each node (dedicated server) in your network, connected by RedisBungee. 
 
 The basic commands:
 
