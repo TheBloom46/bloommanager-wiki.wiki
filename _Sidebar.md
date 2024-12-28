@@ -1,6 +1,3 @@
-
-***
-
 ## Basic Features
 - Requirements
 - Setup
@@ -12,4 +9,3 @@
 - Megamind
 
 
-***
