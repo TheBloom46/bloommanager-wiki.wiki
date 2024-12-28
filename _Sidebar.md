@@ -1,5 +1,5 @@
 ## Basic Features
-- Requirements
+- [Requirements](https://github.com/TheBloom46/bloomanager-wiki/wiki/Requirements)
 - Setup
 - Commands
 - Restart Script
