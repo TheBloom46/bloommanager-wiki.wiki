@@ -1,1 +1,2 @@
-setup information
+# Configuration
+# Docker Script
