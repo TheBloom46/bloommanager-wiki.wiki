@@ -6,6 +6,7 @@
 
 ## Advanced Features
 - Mount Bind
+- IPTables
 - Megamind
 
 
