@@ -1,5 +1,6 @@
 # Configuration
 The configuration will be generated upon the first load of BloomManager
+
 Below is a description of each configuration value: 
 
 `host: <value>`
