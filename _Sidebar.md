@@ -9,4 +9,4 @@
 - IPTables
 - Megamind
 
-
+[Support](https://github.com/TheBloom46/bloomanager-wiki/wiki/Support)
