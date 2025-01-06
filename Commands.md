@@ -27,6 +27,7 @@ The basic commands:
 
 _**/manager acts as an alias to /servers**_
 
+
 `/btp <player>`
 - Teleport to a player's server
 - Requires permission bn.manager.btp
