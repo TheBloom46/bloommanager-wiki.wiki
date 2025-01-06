@@ -40,5 +40,5 @@ Below is a description of each configuration value:
 
 # Docker
 # Finished 
-Thank you for using BloomManager!
+Thank you for buying and using BloomManager!
 Click [here](https://github.com/TheBloom46/bloomanager-wiki/wiki/Commands) for command usage
