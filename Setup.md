@@ -1,5 +1,12 @@
+# Prelude
+Verify you have a working BungeeCord or Velocity proxy with functional RedisBungee and PlayerBalancer configurations. 
+
+BloomManager has been tested and designed to work with a proxy on every dedicated server within your network. _Feel free to experiment with other setups, although support isn't officially offered with system administration-related tasks_
+
+To begin, only use one dedicated server with a single proxy to verify your BloomManager setup works.
+
 # Configuration
-The configuration will be generated upon the first load of BloomManager
+The configuration will be generated upon the first load of BloomManager. Please verify that the version installed corresponds to your proxy.
 
 Below is a description of each configuration value: 
 
