@@ -25,7 +25,7 @@ The basic commands:
 - Requires the permissions bn.manager.admin
 - ex. `/servers connect hubna_xquiv`
 
-## /manager acts as an alias to /servers
+###  /manager acts as an alias to /servers
 
 `/btp <player>`
 - Teleport to a player's server
