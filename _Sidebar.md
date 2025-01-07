@@ -5,8 +5,8 @@
 - [Restart Script](https://github.com/TheBloom46/bloomanager-wiki/wiki/Restart-Script)
 
 ## Advanced Features
-- Mount Bind
-- IPTables
+- [IPTables](https://github.com/TheBloom46/bloomanager-wiki/wiki/IPTables)
 - Megamind
+- Mount Bind
 
 [Support](https://github.com/TheBloom46/bloomanager-wiki/wiki/Support)
