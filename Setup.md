@@ -39,6 +39,14 @@ Below is a description of each configuration value:
 - For example, `upperPort: 27000` 
 
 # Docker
+### Installing Docker
+Review https://docs.docker.com/engine/install/ to install docker
+- Verify docker is on with the command `docker` in terminal 
+
+BloomManager will function incorrectly if docker engine is not online during runtime.
+
+ 
+
 # Finished 
 Thank you for buying and using BloomManager!
 Click [here](https://github.com/TheBloom46/bloomanager-wiki/wiki/Commands) for command usage
