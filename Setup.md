@@ -38,6 +38,20 @@ Below is a description of each configuration value:
 - **Be sure there are plenty of values available between lowerPort and upperPort, as the server creation process can be hindered if all ports are taken**
 - For example, `upperPort: 27000` 
 
+`mountBind: <true/false>`
+- If mount bind should be enabled
+- Review https://github.com/TheBloom46/bloomanager-wiki/wiki/Mount-Bind for more information
+
+`directories: <list>`
+- The directories for mount bind. This value is null by default and should be filled if mountBind is true.
+- ex.
+-> `directories: `
+-> `- /home/nodeSetup/dependencies`
+
+`iptables: <true/false>`
+- If IPTables should be enabled
+- Review https://github.com/TheBloom46/bloomanager-wiki/wiki/IPTables for more information
+
 # Docker
 ### Installing Docker
 Review https://docs.docker.com/engine/install/ to install docker
