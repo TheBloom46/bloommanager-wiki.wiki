@@ -7,6 +7,6 @@
 ## Advanced Features
 - [IPTables](https://github.com/TheBloom46/bloomanager-wiki/wiki/IPTables)
 - Megamind
-- Mount Bind
+- [Mount Bind](https://github.com/TheBloom46/bloomanager-wiki/wiki/Mount-Bind)
 
 [Support](https://github.com/TheBloom46/bloomanager-wiki/wiki/Support)
