@@ -46,6 +46,7 @@ Below is a description of each configuration value:
 - The directories for mount bind. This value is null by default and should be filled if mountBind is true.
 - ex.
 > `directories: `
+
 > `- /home/nodeSetup/dependencies`
 
 `iptables: <true/false>`
