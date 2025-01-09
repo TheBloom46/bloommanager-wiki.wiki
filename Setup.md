@@ -1,5 +1,6 @@
 # Prelude
 Verify you have a working BungeeCord or Velocity proxy with functional RedisBungee and PlayerBalancer configurations. 
+- Find an example configuration of BloomManager, including its dependencies, [here](https://github.com/TheBloom46/bloomanager-wiki/wiki/Example-Configuration)
 
 BloomManager has been tested and designed to work with a proxy on every dedicated server within your network. _Feel free to experiment with other setups, although support isn't officially offered with system administration-related tasks_
 
