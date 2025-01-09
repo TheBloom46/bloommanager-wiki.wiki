@@ -50,9 +50,14 @@ Below is a description of each configuration value:
 
 > `- /home/nodeSetup/dependencies/Essentials.jar`
 
-`iptables: <true/false>`
+`ipTables: <true/false>`
 - If IPTables should be enabled
 - Review https://github.com/TheBloom46/bloomanager-wiki/wiki/IPTables for more information
+
+`nodeIP: <value>`
+- The plugin will determine the proxy's public IP through an external service if left null.
+- Otherwise, this should contain the public IP of the dedicated server on which the proxy is on. This is necessary when formatting connection information and in various plugin logic.
+- For example, `nodeIP: 26.93.12.31` would force the plugin to use 26.93.12.3. Meanwhile, `nodeIP: null` would cause the plugin to determine the server's public IP.
 
 # Docker
 ### Installing Docker
