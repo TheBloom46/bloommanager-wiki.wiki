@@ -48,7 +48,7 @@ Below is a description of each configuration value:
 - ex.
 > `directories: `
 
-> `- /home/nodeSetup/dependencies`
+> `- /home/nodeSetup/dependencies/Essentials.jar`
 
 `iptables: <true/false>`
 - If IPTables should be enabled
