@@ -6,3 +6,4 @@ This feature is recommended if you don't have another spoofing solution like Bun
 Verify iptables is installed by running the command `iptables` in terminal. 
 
 Afterward, set the BloomManager configuration value `iptables:` as true. 
+- If you're using the same start.sh from the example configuration, you're done!
