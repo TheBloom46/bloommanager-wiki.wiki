@@ -2,13 +2,13 @@ Sometimes, multiple servers on your network can have the same plugins. BloomMana
 
 Example configuration: 
 
-`mountBind: true`
+`mountBind: true
 
-`directory: `
+directory:
 
-    `- "/home/nodeSetup/dependencies/Essentials.jar"`
+    - "/home/nodeSetup/dependencies/Essentials.jar"`
 
-    `- "/home/nodeSetup/dependencies/Cosmetics.jar"`
+    - "/home/nodeSetup/dependencies/Cosmetics.jar"`
 
 Now, every BloomManager server created on that node will have the Essentials and Cosmetics plugins found in the directory `/home/nodeSetup/dependencies/`.
 
