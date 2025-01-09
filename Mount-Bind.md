@@ -4,7 +4,7 @@ Example configuration:
 
 > mountBind: true
 
-> directory: `
+> directory: 
 
 >     - "/home/nodeSetup/dependencies/Essentials.jar"
 
