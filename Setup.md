@@ -68,6 +68,11 @@ BloomManager will function incorrectly if docker engine is not online during run
 
 ### Docker Images
 
+BloomManager passes the following arguments to the docker container upon creation 
+1. The RAM expressed in megabytes
+2. The port of the server 
+3. The server name
+
 # Finished 
 Thank you for buying and using BloomManager!
 Click [here](https://github.com/TheBloom46/bloomanager-wiki/wiki/Commands) for command usage
