@@ -24,14 +24,13 @@ dependencies {
 
 ### Main
 ```
-    Megamind megamind = ((BloomManager) this.getProxy().getPluginManager().getPlugin("BloomManager")).getMegamind();
+Megamind megamind = ((BloomManager) this.getProxy().getPluginManager().getPlugin("BloomManager")).getMegamind();
 
 //The below logic registers a task to print "potato" in the console only if the proxy is master`
-    megamindBungee.registerTask("potato printer", new Runnable() {
-      @Override
-      public void run() {
-        getLogger().log(Level.SEVERE, "potato");
-      }
-    }, this);
-
+megamindBungee.registerTask("potato printer", new Runnable() {
+  @Override
+    public void run() {
+      getLogger().log(Level.SEVERE, "potato");
+    }
+  }, this);
 ```
