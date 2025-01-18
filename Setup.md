@@ -46,9 +46,10 @@ Below is a description of each configuration value:
 `directories: <list>`
 - The directories for mount bind. This value is null by default and should be filled if mountBind is true.
 - ex.
-> `directories: `
-
-> `- /home/nodeSetup/dependencies/Essentials.jar`
+```
+ directories: 
+ - /home/nodeSetup/dependencies/Essentials.jar
+```
 
 `ipTables: <true/false>`
 - If IPTables should be enabled
