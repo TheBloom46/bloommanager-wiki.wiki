@@ -74,6 +74,23 @@ BloomManager passes the following arguments to the docker container upon creatio
 2. The port of the server 
 3. The server name
 
+Treat each docker image as a complete server, which you will turn on or off using BloomManager's commands. 
+
+You must create a docker image for every type of server you plan on instantiating on your network. For example, if I want to have my hub, a bedwars hub, and bedwars matches on my network, I must create a separate docker image for my main server hub, bedwars hub, and my bedwars match. 
+
+Please refer to the example setup for more clarity on a correct BloomManager setup. 
+
+# Testing
+Turn on your BungeeCord/velocity proxy and verify there aren't any errors in console. 
+
+Afterward, create a server using one of your docker images using the command `/servers create`
+
+Verify you can connect to the server.
+
+Finally, verify that you can delete the server. 
+ 
+Voila! You now have a basic setup of BloomManager. The hardest part is now done, feel free to look at BloomManager's other features.
+
 # Finished 
 Thank you for buying and using BloomManager!
-Click [here](https://github.com/TheBloom46/bloomanager-wiki/wiki/Commands) for command usage
+Click [here](https://github.com/TheBloom46/bloomanager-wiki/wiki/Commands) for command detailed usage
