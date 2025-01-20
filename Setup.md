@@ -6,6 +6,8 @@ BloomManager has been tested and designed to work with a proxy on every dedicate
 
 To begin, only use one dedicated server with a single proxy to verify your BloomManager setup works.
 
+_Note: Dedicated server and node are used interchangeably on BloomManager documentation_
+
 # Configuration
 The configuration will be generated upon the first load of BloomManager. Please verify that the version installed corresponds to your proxy.
 
