@@ -33,8 +33,22 @@ Unzip the files of option 2 into its own folder.
 
 Please enter the root directory of the unzipped folder
 
-Export your docker images with the command `docker save -o <filename> <image>:<release>`
-- ex. `docker save -o queue.tar queue:latest`
+If you want to use restart script on the example queue and hub: 
+- Open queueRestartScript/BloomManagerRestartScript and enter your redis details to match the BloomManager configuration on the proxy. 
+- Do the same for hubRestartScript
+
+Dockerfile is what is responsible for constructing the docker image
+- In the file provided, edit the line `COPY hub /home` to match the folder you'd like to construct the image with such as `COPY hubRestartScript /home`
+- After editing the Dockerfile, go to the root directory of the unzipped file (where you can see the Dockerfile and the desired server folder) and run `docker build -t <imageName>:latest .`, ex. `docker build -t hubRestartScript:latest .`
+
+
+_If you're building this docker image outside of the dedicated server (such as on your PC), please read below:_
+***
+Export your docker images with the command `docker save -o <filename> <imageName>:<release>`
+- ex. `docker save -o hubRestartScript.tar hubRestartScript:latest`
+
+Upload this file to the dedicated server on which the proxy is running and import this image with `docker load --input <filename>`, ex `docker load --input hubRestartScript.tar`
+***
 
 Follow the rest of the instructions in "Option 1." 
 
