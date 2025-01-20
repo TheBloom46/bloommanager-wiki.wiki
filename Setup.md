@@ -86,6 +86,7 @@ Please refer to the example setup for more clarity on a correct BloomManager set
 Turn on your BungeeCord/velocity proxy and verify there aren't any errors in console. 
 
 Afterward, create a server using one of your docker images using the command `/servers create`
+- View all of the commands with `/servers`
 
 Verify you can connect to the server.
 
