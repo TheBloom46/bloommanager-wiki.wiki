@@ -11,6 +11,6 @@ directory:
     - "/home/nodeSetup/dependencies/Cosmetics.jar"
 ```
 
-Now, every BloomManager server created on that node will have the Essentials and Cosmetics plugins found in the directory `/home/nodeSetup/dependencies/`.
+Now, every BloomManager server created on that node will have the Essentials and Cosmetics plugins found in the directory `/home/nodeSetup/dependencies/` **on the dedicated server of the proxy**.
 
 Read more about docker's mount bind [here](https://docs.docker.com/engine/storage/bind-mounts/). 
