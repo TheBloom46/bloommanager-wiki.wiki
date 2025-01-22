@@ -5,6 +5,7 @@ As plugin jars can't be included by default, please download the following proxy
 - [PlayerBalancer](https://github.com/BGHDDevelopment/PlayerBalancer/releases) (**You must download PlayerBalancer-Velocity for this example setup**) (configured for version 2.3.6)
 - [RedisBungee(ValioBungee)](https://github.com/ProxioDev/ValioBungee/releases) (**You must download RedisBungee-Proxy-Velocity for this example setup**) (configured for version 0.12.4) 
 - BloomManager-Velocity
+- RestartScript (if applicable)
 
 Verify that docker is installed and running as guided [here](https://github.com/TheBloom46/bloommanager-wiki/wiki/Setup#docker)
 
@@ -36,6 +37,7 @@ Please enter the root directory of the unzipped folder
 If you want to use restart script on the example queue and hub: 
 - Open queueRestartScript/BloomManagerRestartScript and enter your redis details to match the BloomManager configuration on the proxy. 
 - Do the same for hubRestartScript
+- Add the RestartScript.jar to hubRestartScript and queueRestartScript
 
 Dockerfile is what is responsible for constructing the docker image
 - In the file provided, edit the line `COPY hub /home` to match the folder you'd like to construct the image with such as `COPY hubRestartScript /home`
