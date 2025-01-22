@@ -5,7 +5,7 @@ As plugin jars can't be included by default, please download the following proxy
 - [PlayerBalancer](https://github.com/BGHDDevelopment/PlayerBalancer/releases) (**You must download PlayerBalancer-Velocity for this example setup**) (configured for version 2.3.6)
 - [RedisBungee(ValioBungee)](https://github.com/ProxioDev/ValioBungee/releases) (**You must download RedisBungee-Proxy-Velocity for this example setup**) (configured for version 0.12.4) 
 - BloomManager-Velocity
-- RestartScript (if applicable)
+- RestartScript (if using option 2)
 
 Verify that docker is installed and running as guided [here](https://github.com/TheBloom46/bloommanager-wiki/wiki/Setup#docker)
 
