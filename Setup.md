@@ -2,9 +2,9 @@
 Verify you have a working BungeeCord or Velocity proxy with functional RedisBungee and PlayerBalancer configurations. 
 - **Recommended:** Test a fully working example setup of BloomManager before creating your own [here](https://github.com/TheBloom46/bloomanager-wiki/wiki/Example-Configuration)
 
-BloomManager has been tested and designed to work with a proxy on every dedicated server within your network. _Feel free to experiment with other setups, although support isn't officially offered with system administration-related tasks_
+BloomManager has been tested and designed to work with a proxy on every dedicated server (or node) within your network. _Feel free to experiment with other setups, although support isn't officially offered with system administration-related tasks_
 
-To begin, only use one dedicated server with a single proxy to verify your BloomManager setup works.
+To begin, only use one node with a single proxy to verify your BloomManager setup works.
 
 _Note: Dedicated server and node are used interchangeably on BloomManager documentation_
 
@@ -59,7 +59,7 @@ Below is a description of each configuration value:
 
 `nodeIP: <value>`
 - The plugin will determine the proxy's public IP through an external service if left null.
-- Otherwise, this should contain the public IP of the dedicated server on which the proxy is on. This is necessary when formatting connection information and in various plugin logic.
+- Otherwise, this should contain the public IP of the node on which the proxy is on. This is necessary when formatting connection information and in various plugin logic.
 - For example, `nodeIP: 26.93.12.31` would force the plugin to use 26.93.12.3. Meanwhile, `nodeIP: null` would cause the plugin to determine the server's public IP.
 
 # Docker
