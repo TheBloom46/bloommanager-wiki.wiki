@@ -1,6 +1,6 @@
 The minimum requirements to use BloomManager:
 - A Redis database
-- A dedicated server/a server where you have SSH permission (tested with RockyLinux 9) (classified as a node) 
+- A dedicated server/a server where you have SSH permission (tested with RockyLinux 9) (classified as a node by plugin documentation) 
 - Basic system administration knowledge
 - Java 17 or later
 
