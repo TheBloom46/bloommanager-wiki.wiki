@@ -17,7 +17,7 @@ Unzip the files of option 1 into its own folder.
 Drag and drop the downloaded plugin jars from above into the `velocity/plugins` directory.
 - Input your redis database credentials into the RedisBungee and BloomManager configuration. 
 
-Load the docker images onto the dedicated server using `docker load --input <file>`
+Load the docker images onto the node using `docker load --input <file>`
 - ex. `docker load --input queue.tar`
 
 Verify the docker images (`hub` and `queue` for option 1) are loaded with `docker images`
@@ -49,7 +49,7 @@ _If you're building this docker image outside of the dedicated server (such as o
 Export your docker images with the command `docker save -o <filename> <imageName>:<release>`
 - ex. `docker save -o hubRestartScript.tar hubRestartScript:latest`
 
-Upload this file to the dedicated server on which the proxy is running and import this image with `docker load --input <filename>`, ex `docker load --input hubRestartScript.tar`
+Upload this file to the node on which the proxy is running and import this image with `docker load --input <filename>`, ex `docker load --input hubRestartScript.tar`
 ***
 
 Follow the rest of the instructions in "Option 1." 
