@@ -8,7 +8,7 @@ As plugin jars can't be included by default, please download the following proxy
 
 Verify that docker is installed and running as guided [here](https://github.com/TheBloom46/bloommanager-wiki/wiki/Setup#docker)
 
-# Option 1 (click to download)
+# [Option 1 (click to download)](https://drive.google.com/file/d/1XR72WpZ6VLy5vNgLMmLrl_p7LvEGUAni/view?usp=sharing)
 This "easier" option does not show the docker image-building process. Since this setup doesn't allow you to modify the files on the example docker images, the Restart Script feature isn't natively supported. 
 
 Unzip the files of option 1 into its own folder.
@@ -26,7 +26,7 @@ Start the velocity by running `start.sh` in the `velocity` directory
 Test the configuration in the methods mentioned [here](https://github.com/TheBloom46/bloommanager-wiki/wiki/Setup#testing)
 - An example usage of `/servers create` with option 1 would be `/servers create queue 2000 queue`
 
-# Option 2 (click to download)
+# [Option 2 (click to download)](https://drive.google.com/file/d/17IGt7N6R3CSwI_uOKefDPobLEphfunjh/view?usp=sharing)
 This option shows you an example of building the docker images, also allowing you to enable the [Restart Script](https://github.com/TheBloom46/bloommanager-wiki/wiki/Restart-Script) functionality.
 
 Unzip the files of option 2 into its own folder.
