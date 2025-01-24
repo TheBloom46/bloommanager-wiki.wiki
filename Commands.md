@@ -5,6 +5,7 @@ The basic commands:
 `/servers create <name> <ram> <sections>` 
 - This creates a server on the node on which this command is run
 - This command can only be run on console
+- `<ram>` is the megabytes allocated to the server, expressed in megabytes. Ex. `2000` would be 2 gigabytes of RAM
 - ex. `/servers create hubna 3000 hubs`
 
 `/servers remove <name>`
