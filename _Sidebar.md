@@ -9,5 +9,5 @@
 - [Megamind](https://github.com/TheBloom46/bloommanager-wiki/wiki/Megamind)
 - [Mount Bind](https://github.com/TheBloom46/bloomanager-wiki/wiki/Mount-Bind)
 
-[Purchase](https://polymart.org/resource/bloommanager.7117)
-[Support](https://github.com/TheBloom46/bloomanager-wiki/wiki/Support)
+ [Purchase](https://polymart.org/resource/bloommanager.7117)
+ [Support](https://github.com/TheBloom46/bloomanager-wiki/wiki/Support)
