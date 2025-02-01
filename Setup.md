@@ -63,6 +63,15 @@ Below is a description of each configuration value:
 - For example, `nodeIP: 26.93.12.31` would force the plugin to use 26.93.12.3. Meanwhile, `nodeIP: null` would cause the plugin to determine the server's public IP.
 
 # Docker
+This is the most challenging aspect of BloomManager. Every server that can be created multiple times should be a docker image
+What shouldn't be a docker image: 
+- A survival server 
+- A server where data is stored locally, such as the world file or plugin data
+What should be a docker image:
+- A hub
+- A minigame match
+- Any server where the data persists between servers of the same type (like two hubs where the player balances are synchronized between both servers)
+
 ### Installing Docker
 Review https://docs.docker.com/engine/install/ to install docker
 - Verify docker is on with the command `docker` in terminal 
@@ -71,12 +80,12 @@ BloomManager will function incorrectly if docker engine is not online during run
 
 ### Docker Images
 
-BloomManager passes the following arguments to the docker container upon creation 
+BloomManager passes the following arguments to the docker container upon creation; they don't have to be used.
 1. The RAM expressed in megabytes
 2. The port of the server 
 3. The server name
 
-Treat each docker image as a complete server, which you will turn on or off using BloomManager's commands. 
+Treat each docker image as a complete server, which you will create and erase using BloomManager's commands. 
 
 You must create a docker image for every type of server you plan on instantiating on your network. For example, if I want to have my hub, a bedwars hub, and bedwars matches on my network, I must create a separate docker image for my main server hub, bedwars hub, and my bedwars match. 
 
