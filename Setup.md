@@ -88,10 +88,12 @@ BloomManager passes the following arguments to the docker container upon creatio
 3. The server name
 
 They don't have to be used, but errors can occur if they aren't expected by the docker image. ex.
-> FROM ...
-> ARG ram
-> ARG port
-> ARG name
+```
+FROM ...
+ARG ram
+ARG port
+ARG name
+```
 is found in the example configuration's dockerfile.
 
 Additionally, BloomManager runs docker containers with the argument `--net=host`, this shares the network of the dedicated server to the docker container.
