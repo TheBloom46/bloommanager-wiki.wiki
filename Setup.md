@@ -97,7 +97,7 @@ ARG name
 is found in the example configuration's dockerfile.
 
 
-Additionally, BloomManager runs docker containers with the argument `--net=host`, this shares the network of the dedicated server to the docker container.
+<br />Additionally, BloomManager runs docker containers with the argument `--net=host`, this shares the network of the dedicated server to the docker container.
 
 Treat each docker image as a complete server, which you will create and erase using BloomManager's commands. 
 
