@@ -64,9 +64,11 @@ Below is a description of each configuration value:
 
 # Docker
 This is the most challenging aspect of BloomManager. Every server that can be created multiple times should be a docker image
+
 What shouldn't be a docker image: 
 - A survival server 
 - A server where data is stored locally, such as the world file or plugin data
+
 What should be a docker image:
 - A hub
 - A minigame match
