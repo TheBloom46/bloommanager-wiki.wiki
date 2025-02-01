@@ -87,6 +87,8 @@ BloomManager passes the following arguments to the docker container upon creatio
 2. The port of the server 
 3. The server name
 
+Additionally, BloomManager runs docker containers with the argument `--net=host`, this shares the network of the dedicated server to the docker container.
+
 Treat each docker image as a complete server, which you will create and erase using BloomManager's commands. 
 
 You must create a docker image for every type of server you plan on instantiating on your network. For example, if I want to have my hub, a bedwars hub, and bedwars matches on my network, I must create a separate docker image for my main server hub, bedwars hub, and my bedwars match. 
