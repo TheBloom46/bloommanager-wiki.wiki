@@ -82,10 +82,17 @@ BloomManager will function incorrectly if docker engine is not online during run
 
 ### Docker Images
 
-BloomManager passes the following arguments to the docker container upon creation; they don't have to be used.
+BloomManager passes the following arguments to the docker container upon creation.
 1. The RAM expressed in megabytes
 2. The port of the server 
 3. The server name
+
+They don't have to be used, but errors can occur if they aren't expected by the docker image. ex.
+> FROM ...
+> ARG ram
+> ARG port
+> ARG name
+is found in the example configuration's dockerfile.
 
 Additionally, BloomManager runs docker containers with the argument `--net=host`, this shares the network of the dedicated server to the docker container.
 
