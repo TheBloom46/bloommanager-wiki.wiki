@@ -78,7 +78,9 @@ What should be a docker image:
 Review https://docs.docker.com/engine/install/ to install docker
 - Verify docker is on with the command `docker` in terminal 
 
-BloomManager will function incorrectly if docker engine is not online during runtime.
+BloomManager will function incorrectly if docker engine is not online during runtime.<br />
+
+_**If you're setting up option 1 of the example setup, you don't need to read the information I've included below.**_ <br /> <br />
 
 ### Docker Images
 
