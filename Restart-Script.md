@@ -5,7 +5,7 @@ Run the restart script jar([download here](https://drive.google.com/file/d/1UI0-
 
 In the configuration, fill in the fields to match that of the proxy's Redis database.
 
-The Restart Script jar is meant to be run after a Minecraft server within the docker image shuts down. You must pass the name of the server that is being shut down and recreated as a startup argument of the jar.
+The Restart Script jar is meant to be run after a Minecraft server **within the docker image** shuts down. You must pass the name of the server that is being shut down and recreated as a startup argument of the jar.
  
 Example from the example setup's startup script "start.sh":
 
