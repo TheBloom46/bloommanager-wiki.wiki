@@ -25,7 +25,7 @@ Verify the docker images (`hub` and `queue` for option 1) are loaded with `docke
 Start the velocity by running `start.sh` in the `velocity` directory 
 
 Test the configuration in the methods mentioned [here](https://github.com/TheBloom46/bloommanager-wiki/wiki/Setup#testing)
-- An example usage of `/servers create` with option 1 would be `/servers create queue 2000 queue`
+- An example usage of `/servers create` with option 1 would be `/servers create queue 2000 queues`
 
 # [Option 2 (click to download)](https://drive.google.com/file/d/17IGt7N6R3CSwI_uOKefDPobLEphfunjh/view?usp=sharing)
 This option shows you an example of building the docker images, also allowing you to enable the [Restart Script](https://github.com/TheBloom46/bloommanager-wiki/wiki/Restart-Script) functionality.
