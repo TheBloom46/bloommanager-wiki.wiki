@@ -27,7 +27,7 @@ Start the velocity by running `start.sh` in the `velocity` directory
 Test the configuration in the methods mentioned [here](https://github.com/TheBloom46/bloommanager-wiki/wiki/Setup#testing)
 - An example usage of `/servers create` with option 1 would be `/servers create queue 2000 queues`
 
-# [Option 2 (click to download)](https://drive.google.com/file/d/1HNSXlTumEyv0rNEZfH6AWMGSFczVNkxn/view?usp=sharing)
+# [Option 2 (click to download)](https://drive.google.com/file/d/13cHRzVd3iYW67GZquI4iZ7yB6h2vFdV_/view?usp=sharing)
 This option shows you an example of building the docker images, also allowing you to enable the [Restart Script](https://github.com/TheBloom46/bloommanager-wiki/wiki/Restart-Script) functionality.
 
 Unzip the files of option 2 into its own folder.
