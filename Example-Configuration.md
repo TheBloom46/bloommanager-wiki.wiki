@@ -42,6 +42,7 @@ If you want to use restart script on the example queue and hub:
 Dockerfile is what is responsible for constructing the docker image
 - In the file provided, edit the line `COPY hub /home` to match the folder you'd like to construct the image with such as `COPY hubrestartscript /home`
 - After editing the Dockerfile, go to the root directory of the unzipped file (where you can see the Dockerfile and the desired server folder) and run `docker build -t <imageName>:latest .`, ex. `docker build -t hubrestartscript:latest .`
+- Learn more about Dockerfiles [here](https://docs.docker.com/reference/dockerfile/) 
 
 
 _If you're building this docker image outside of the dedicated server (such as on your PC), please read below:_
