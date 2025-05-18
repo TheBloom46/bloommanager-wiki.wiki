@@ -1,5 +1,7 @@
 Support is offered but not guaranteed with every BloomManager license. 
 
+Please review the [common issues page](https://github.com/TheBloom46/bloommanager-wiki/wiki/Common-Issues) before contacting support. 
+
 ### Support will:
 - Accept bug reports and investigate solutions
 - Accept suggestions for features
