@@ -1,0 +1,2 @@
+**Networking Problems/Inability to connect to Minecraft server**
+If you're running BloomManager or any Minecraft server (not a proxy server) on DigitalOcean droplets, IPV6 is preferred over IPV4. Thus, you have to tell the JVM (Java Virtual Machine) to prefer IPV4 in your `start.sh`. I recommend the following flags: `-Djava.net.preferIPv4Stack=false -Djava.net.preferIPv6Addresses=false`
