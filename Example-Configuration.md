@@ -3,7 +3,7 @@ An example BloomManager configuration using Velocity as the proxy and PaperSpigo
 # Downloads
 As plugin jars can't be included by default, please download the following proxy plugins: 
 - [PlayerBalancer](https://github.com/BGHDDevelopment/PlayerBalancer/releases) (**You must download PlayerBalancer-Velocity for this example setup**) (configured for version 2.3.6)
-- [RedisBungee(ValioBungee)](https://github.com/ProxioDev/ValioBungee/releases) (**You must download RedisBungee-Proxy-Velocity for this example setup**) (configured for version 0.12.4) 
+- [RedisBungee(ValioBungee)](https://github.com/ProxioDev/ValioBungee/releases) (**You must download RedisBungee-Proxy-Velocity for this example setup**) (configured for version 0.12.5) 
 - [BloomManager](https://polymart.org/resource/bloommanager.7117)
 - [RestartScript](https://drive.google.com/file/d/1UI0-_uooAgXZfXtuBlLc3ChuoAkfXkvx/view) (if using option 2)
 
