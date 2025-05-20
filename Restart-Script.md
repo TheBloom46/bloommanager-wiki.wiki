@@ -1,4 +1,6 @@
-You're now able to use all of BloomManager's commands, but there's one potential problem. You want your servers created by BloomManager to passively update (without removing them and creating them) to the newest version of their respective docker image. For this, BloomManager includes a jar you can run upon restart to ensure that the BloomManager instance will match the latest docker image version upon restart. 
+You're now able to use all of BloomManager's commands, but there's one potential problem. You want your servers created by BloomManager to passively update (without removing them and recreating them) to the newest version of their respective docker image. For this, BloomManager includes a jar you can run within a docker container to create another docker container in place of the outdated docker container. 
+
+Imagine you have a bedwars docker image and you want to update the plugins within gracefully. Well, you can have the restart script jar trigger when a bedwars match ends (`/stop` is run) from within the start.sh of the docker image. After `/stop` is run, the server will be removed from BloomManager as if you ran `/servers remove`, and a new server will be created with the same properties (sections, RAM amount, etc). 
 
 Note: **This is incompatible with Option 1 of the example setup.** You must use Option 2 for this functionality or make your own docker images.
 
