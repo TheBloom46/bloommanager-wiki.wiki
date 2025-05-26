@@ -5,7 +5,7 @@ Imagine you have a bedwars docker image and you want to update the plugins withi
 Note: **This is incompatible with Option 1 of the example setup.** You must use Option 2 for this functionality or make your own docker images.
 
 ### Setup
-Run the restart script jar([download here](https://drive.google.com/file/d/1n7krI1TK55C06Q0N4B9NqAP_FQ59WCwf/view?usp=sharing)) to create a configuration directory.
+Run the restart script jar([download here](https://drive.google.com/file/d/1NTej3Bp1cKdjyz2lZh5UwXHmSsE7uue5/view?usp=sharing)) to create a configuration directory.
 
 In the configuration, fill in the fields to match that of the proxy's Redis database.
 
