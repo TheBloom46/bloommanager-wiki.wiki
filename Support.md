@@ -10,4 +10,4 @@ Please review the [common issues page](https://github.com/TheBloom46/bloommanage
 - Help you with system administration-related tasks (but we will try to answer your questions if known)
 - Ask you for passwords, SSH information, or personal information
 
-Join our discord for support at https://bn.gg/discord
+Join our discord for support at https://discord.gg/Z8JNnKBdb6
